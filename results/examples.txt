@@ -1,0 +1,4 @@
+One wrong entity per configuration. C = Created, U = Updated, D = Deleted; the number is the version.
+
+Scale-out (seed 1): zombie entity 118: published [C1 U2 U3 U4 U5 U6 D7] applied [C1 U2 U3 U5 U4 D7 U6]
+Version check (seed 1): zombie entity 26: published [C1 U2 U3 D4] applied [C1 U2 D4 U3]

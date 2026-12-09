@@ -1,0 +1,31 @@
+config,seed,messages,entities,seconds,throughput,wrong,zombie,stale,timed_out
+Baseline,1,2390,500,15.90,150,0,0,0,no
+Scale-out,1,2390,500,4.80,498,18,2,16,no
+Version check,1,2390,500,4.98,480,1,1,0,no
+Version check + tombstone,1,2390,500,4.87,491,0,0,0,no
+Partitioned,1,2390,500,5.55,430,0,0,0,no
+Single active consumer,1,2390,500,15.93,150,0,0,0,no
+Baseline,2,2403,500,16.10,149,0,0,0,no
+Scale-out,2,2403,500,4.84,496,11,4,7,no
+Version check,2,2403,500,4.98,482,4,4,0,no
+Version check + tombstone,2,2403,500,4.87,493,0,0,0,no
+Partitioned,2,2403,500,5.91,406,0,0,0,no
+Single active consumer,2,2403,500,16.25,148,0,0,0,no
+Baseline,3,2452,500,16.30,150,0,0,0,no
+Scale-out,3,2452,500,4.86,504,14,3,11,no
+Version check,3,2452,500,4.94,496,4,4,0,no
+Version check + tombstone,3,2452,500,4.80,511,0,0,0,no
+Partitioned,3,2452,500,5.68,432,0,0,0,no
+Single active consumer,3,2452,500,16.28,151,0,0,0,no
+Baseline,4,2380,500,15.55,153,0,0,0,no
+Scale-out,4,2380,500,4.82,494,13,1,12,no
+Version check,4,2380,500,4.72,504,1,1,0,no
+Version check + tombstone,4,2380,500,4.84,491,0,0,0,no
+Partitioned,4,2380,500,5.40,440,0,0,0,no
+Single active consumer,4,2380,500,15.75,151,0,0,0,no
+Baseline,5,2396,500,15.75,152,0,0,0,no
+Scale-out,5,2396,500,4.81,498,17,4,13,no
+Version check,5,2396,500,4.95,484,2,2,0,no
+Version check + tombstone,5,2396,500,4.83,496,0,0,0,no
+Partitioned,5,2396,500,5.55,431,0,0,0,no
+Single active consumer,5,2396,500,15.42,155,0,0,0,no
